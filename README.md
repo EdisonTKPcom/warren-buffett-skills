@@ -25,11 +25,16 @@ Then ask in plain words:
 
 ## Principles, not quotes
 
-The skills paraphrase Buffett's ideas and cite the letter year so you can read the original at [berkshirehathaway.com/letters](https://www.berkshirehathaway.com/letters/letters.html). Direct quotes are short and attributed. Many viral "Buffett quotes" have no source, so the skills tell Claude to check before quoting.
+The skills paraphrase Buffett's ideas and cite the letter year so you can read the original at [berkshirehathaway.com/letters](https://www.berkshirehathaway.com/letters/letters.html). Direct quotes are short and attributed. Many viral "Buffett quotes" have no source, so the skills tell Claude to check before quoting. [QUOTES.md](QUOTES.md) checks nine lines from a widely shared quote carousel: which are his, which is Ben Graham's, and which have no source.
 
 ## Disclaimer
 
 Educational frameworks for thinking, not investment, legal or tax advice. The author is not a licensed investment adviser. Not affiliated with or endorsed by Warren Buffett, his estate or Berkshire Hathaway Inc. Examples use hypothetical companies and numbers.
+
+## Changelog
+
+- **v1.1 (2 Dec 2026):** temperament and think-for-yourself checks, a "you" row for learning time, a plant-trees horizon for moat work, a permanent-loss rule, and a viral-quote check.
+- **v1.0 (2 Dec 2026):** first release.
 
 ## License
 

@@ -1,6 +1,6 @@
 ---
 name: "buffett-investment-memo"
-description: "Buffett's test for a stock, private business or property: competence gate, four filters, owner earnings, intrinsic value, margin of safety, verdict. Use for 巴菲特, 价值投资, 安全边际, is X a buy."
+description: "Buffett's test for a stock, private business or property: competence gate, four filters, owner earnings, intrinsic value, margin of safety, verdict, plus a viral-quote check. Use for 巴菲特, 价值投资, 安全边际, is X a buy."
 ---
 
 # 巴菲特 Investment Memo — value the business, then the price
@@ -57,6 +57,8 @@ Analysis to inform the user's own decision, never a buy or sell instruction. Say
    If the price only works in the bull case, there is no margin of safety.
 
 8. **市场先生 Mr. Market check (1987 letter).** Why is the price here? Write the crowd's story in one line, then judge it: temporary (a bad quarter, a sector panic, a fixable mistake) or permanent (the moat is breached)? Buffett leaned in when the crowd panicked and held back when it was euphoric (1986). Two more checks: would the user hold it if they couldn't sell for ten years (1996)? Is any of it bought with borrowed money? Berkshire's own shares fell 37–59% four times, and Buffett called that the strongest case against owning stocks on borrowed money (2017).
+   - **Temperament.** Buffett held that beyond ordinary intelligence, temperament decides investing results. Write down the price at which the user would panic-sell; if a 50% fall would force a sale, the position is too big.
+   - **Think for yourself.** Write the thesis before reading anyone else's view. Being agreed with doesn't make it right; the facts and the reasoning do (Buffett, after Graham).
 
 9. **Kill list and sizing.** 3–5 thesis-breakers, each a metric with a trigger (e.g. gross margin down 3 points two years running; ROE below 15% twice; a related-party deal above 5% of revenue; a debt-funded deal outside the core). In Buffett's frame you sell when the economics break, trust in management breaks, or a clearly better use of the money appears — not because the price fell. "Forever" (1988) was reserved for outstanding businesses run by outstanding managers. Size: concentrate only where competence and margin are both high — the 20-slot punch card (→ `buffett-capital-allocation`). For anyone who can't pass step 2 on individual businesses, Buffett's stated default was a low-cost index fund (1993, 2013 letters); present that as his view, not as advice.
 
@@ -110,8 +112,22 @@ Close with one line: **price RM__ · value RM__–__ · margin __%**, and what w
 
 - Quote only primary sources: Berkshire shareholder letters (berkshirehathaway.com/letters), the Owner's Manual, partnership letters, annual-meeting transcripts or video, verified interviews. Cite the year.
 - Keep quotes short and rare; paraphrase the rest. The letters are copyrighted.
-- Many viral "Buffett quotes" have no source, and "price is what you pay" is Ben Graham's line, which Buffett credited to him. Check before posting.
+- Many viral "Buffett quotes" have no source, and quote cards from other accounts are not sources. Check every line against the viral quote check below, or find the primary source, before posting.
 - Never put invented words in his mouth, even in "what would Buffett say" role-play — label that as reasoning in his framework.
+
+### Viral quote check (December 2026)
+
+| Viral line | What the record shows | Use it as |
+|---|---|---|
+| "Be fearful when others are greedy…" | Buffett, 1986 letter; repeated in his October 2008 New York Times op-ed | Quote it, with the year |
+| "Price is what you pay; value is what you get" | Ben Graham's line; Buffett credited him (2008 letter) | Credit Graham |
+| "Someone's sitting in the shade today…" | Buffett, January 1991, as quoted in Kilpatrick's *Of Permanent Value*; the image is an old proverb | Quote it, with the date |
+| "The best investment… in yourself" | Buffett said versions of this often, e.g. at the 2022 annual meeting; the add-on "the more you learn, the more you'll earn" has no source | Quote the first idea only |
+| "I just sit in my office and read all day" | Widely reported; the lead-in "make reading a habit" was a journalist's caption, not his words | Use the reading line alone, or his own estimate of five to six hours a day (Time interview) |
+| "You can't look around for people to agree with you…" | From an interview; the closing line about detaching from the crowd paraphrases a different talk | Quote only the interview part |
+| "Rule No. 1: Never lose money…" | Widely attributed and long repeated in Buffett compilations; no primary source pinned | Say "widely attributed to Buffett" |
+| "Until you can manage your emotions…" | No primary source found | Paraphrase his view on temperament |
+| "…more disciplined than the rest" | No primary source found | Paraphrase; don't quote |
 
 ## Hand-offs
 

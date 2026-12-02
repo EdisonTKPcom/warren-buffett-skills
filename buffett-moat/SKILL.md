@@ -51,6 +51,7 @@ High returns attract attackers; capitalism sends a competitor to every profitabl
    - Keep a weekly moat ledger, one line: what widened it this week, what narrowed it.
    - Stop-doing list: discounts that train customers to wait, features copied from rivals that add no lock-in, growth that needs heavy capital at low returns.
    - Put a pricing test on the calendar every quarter.
+   - Plant trees: moat work pays back over years, not quarters. Judge each moat investment on a 5–10 year horizon; Buffett's 1991 line about sitting in the shade of a tree planted long ago is the test.
    - Moat KPIs: price premium, gross margin, retention, CAC payback, share in the target segment.
    - Fund moat work like capital, not expense — but only where step 5 shows high incremental returns (→ `buffett-capital-allocation`).
 

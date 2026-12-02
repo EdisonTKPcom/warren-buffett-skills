@@ -13,7 +13,7 @@ Analysis to inform the owner's decisions; not financial, legal or tax advice.
 
 ## Method (proceed, don't ask — state each assumption in one line)
 
-1. **Inventory — one row per bet.** Every business, product, property, investment and side project: capital put in to date, cash taken out, last-12-months owner earnings or burn (cash, not valuation), founder hours a week, what the next RM100k or next 10 hours would do, moat grade (`buffett-moat`), inside or outside your circle of competence. Price founder time (default: what a replacement operator would cost per hour). Missing numbers → estimate, mark "est.", and list them as data to collect.
+1. **Inventory — one row per bet.** Every business, product, property, investment and side project: capital put in to date, cash taken out, last-12-months owner earnings or burn (cash, not valuation), founder hours a week, what the next RM100k or next 10 hours would do, moat grade (`buffett-moat`), inside or outside your circle of competence. Price founder time (default: what a replacement operator would cost per hour). Add one more row, **you**: hours a week of reading and deliberate practice. Buffett called developing yourself the best investment by far, since skills can't be taxed or inflated away (2022 annual meeting), and by his own account he read five to six hours a day. Ring-fence those hours like the liquidity floor. Missing numbers → estimate, mark "est.", and list them as data to collect.
 
 2. **Set the hurdle — opportunity cost.** Every bet has to beat the best alternative you understand, after risk:
    - Paying down a loan at X% is a guaranteed X% return.
@@ -37,9 +37,10 @@ Analysis to inform the owner's decisions; not financial, legal or tax advice.
 
    Turnaround plans get extra scepticism: turnarounds seldom turn (1979), and a brilliant manager sent into bad economics usually loses to the economics (1980).
 
-6. **Concentrate — the punch card.** Buffett taught business-school students to act as if they had a lifetime card with 20 punches, one per big decision (retold by Munger in 1994; Buffett at the University of Florida, 1998). Set an active-bet limit (default: three bets with real capital plus one small experiment). Rank by (incremental return − hurdle) × confidence; the top ones get the capital and the hours. Everything else goes to **Not now** or **Too hard**.
+6. **Concentrate — the punch card.** Buffett taught business-school students to act as if they had a lifetime card with 20 punches, one per big decision (retold by Munger in 1994; Buffett at the University of Florida, 1998). Set an active-bet limit (default: three bets with real capital plus one small experiment). Rank by (incremental return − hurdle) × confidence; the top ones get the capital and the hours. Everything else goes to **Not now** or **Too hard**. Discipline beats brilliance here: write the rules down before the next exciting opportunity arrives, not after.
 
 7. **Balance-sheet rules — never skip.**
+   - Avoid permanent loss first. The "Rule No. 1: never lose money" line widely attributed to Buffett is about permanent loss, not price swings; a 50% loss needs a 100% gain to get back to even.
    - No debt that one bad year can call in. Buffett on LTCM's collapse (University of Florida, 1998): very able people went broke by risking money they needed to chase money they didn't need.
    - Liquidity floor: cash ≥ N months of fixed costs (state N; default 6), kept outside the hurdle maths and never "invested".
    - Count personal and director guarantees and cross-default clauses as liabilities.
